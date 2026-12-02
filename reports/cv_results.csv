@@ -1,0 +1,9 @@
+model,family,imbalance_strategy,cv_precision_mean,cv_precision_std,cv_recall_mean,cv_recall_std,cv_f1_mean,cv_f1_std,cv_roc_auc_mean,cv_roc_auc_std,cv_pr_auc_mean,oof_tuned_threshold,oof_tuned_precision,oof_tuned_recall,oof_tuned_f1
+XGBoost (SMOTE),XGBoost,SMOTE(0.25),0.8994,0.0222,0.7636,0.0377,0.8253,0.0181,0.9919,0.0016,0.8591,0.45,0.8852,0.7783,0.8283
+XGBoost (Baseline),XGBoost,None,0.9319,0.027,0.6947,0.0489,0.7948,0.0293,0.991,0.0033,0.8513,0.39,0.9146,0.7389,0.8174
+XGBoost (Weighted),XGBoost,scale_pos_weight,0.6584,0.0392,0.8201,0.0229,0.7299,0.0276,0.9921,0.0028,0.8459,0.81,0.8428,0.766,0.8026
+RandomForest (SMOTE),RandomForest,SMOTE(0.25),0.8662,0.0308,0.7268,0.0542,0.7892,0.0346,0.9873,0.0058,0.8384,0.52,0.8845,0.7167,0.7918
+RandomForest (Class Weight),RandomForest,balanced_subsample,0.8719,0.0162,0.6848,0.0365,0.7665,0.0213,0.9882,0.0069,0.8181,0.47,0.8537,0.7044,0.7719
+LogReg (Baseline),LogisticRegression,None,0.8669,0.0299,0.6701,0.0348,0.7554,0.0262,0.9896,0.007,0.8115,0.33,0.7979,0.7389,0.7673
+LogReg (SMOTE),LogisticRegression,SMOTE(0.25),0.3575,0.0332,0.8793,0.0206,0.5078,0.0352,0.9892,0.0063,0.7666,0.94,0.7194,0.7389,0.729
+LogReg (Class Weight),LogisticRegression,class_weight=balanced,0.1735,0.0073,0.9113,0.0296,0.2915,0.0114,0.9893,0.0063,0.7461,0.95,0.5388,0.8202,0.6504
